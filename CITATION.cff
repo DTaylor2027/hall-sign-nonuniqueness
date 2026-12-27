@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the Version 1 preprint when using these results."
+title: "Identical conductivity laws and opposite Hall signs in isotropic two-phase composites"
+authors:
+  - family-names: "Taylor"
+    given-names: "Dylan"
+version: "1"
+date-released: "2026-12-27"
+repository-code: "https://github.com/DTaylor2027/hall-sign-nonuniqueness"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: "Taylor"
+      given-names: "Dylan"
+  title: "Identical conductivity laws and opposite Hall signs in isotropic two-phase composites"
+  year: 2026
+  url: "https://github.com/DTaylor2027/hall-sign-nonuniqueness"
+  notes: "Version 1, 27 December 2026. Research preprint."
